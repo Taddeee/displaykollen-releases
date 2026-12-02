@@ -5,6 +5,15 @@
     <description>Uppdateringar för Displaykollen</description>
     <language>sv</language>
     <item>
+      <title>Version 0.3.0</title>
+      <pubDate>Wed, 02 Dec 2026 15:08:29 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>Displaykollen uppdaterar sig nu automatiskt i bakgrunden (går att stänga av i Inställningar). Menypanelen stängs inte längre när du drar i ljusstyrkereglaget. Reglaget går från 0 % (helt släckt) till 100 %, och XDR-boost har en egen kontroll. Rutan 'Du har senaste versionen' stängs först när du trycker Stäng.</description>
+      <enclosure url="https://raw.githubusercontent.com/Taddeee/displaykollen-releases/main/mac/Displaykollen-0.3.0.dmg" sparkle:edSignature="3OaL5jHoO9klN82N0mXGDOmKnvowvcLo73kWnzSTdyifzLFBiCH6EQNuUPcWecsTwGWWTldagOUsv02Ag9DcBQ==" length="7946841" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 0.2.9</title>
       <pubDate>Sat, 28 Nov 2026 01:44:21 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
@@ -21,15 +30,6 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>Sök efter uppdatering jämför nu den installerade versionen med GitHub och med repot. Du får alltså inte längre beskedet 'senaste versionen' när en nyare version finns.</description>
       <enclosure url="https://raw.githubusercontent.com/Taddeee/displaykollen-releases/main/mac/Displaykollen-0.2.8.dmg" sparkle:edSignature="YDUUHrNWdl/jC3vOgliHxCco5J2/Tl4kMgKFEd28vv0C34WTnlbSw1tlbVHzJMQaY5OeYUd6RmYwO7hOoGddDQ==" length="7846280" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>Version 0.2.7</title>
-      <pubDate>Fri, 27 Nov 2026 08:36:17 GMT</pubDate>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>Inga fler lila/magenta ytor på Samsung-plattan: nyckelbild skickas direkt när bilden börjar röra sig igen, efter väckning och vid codec-byte, och plattan begär en ny nyckelbild och visar senaste goda bild vid avkodarfel.</description>
-      <enclosure url="https://raw.githubusercontent.com/Taddeee/displaykollen-releases/main/mac/Displaykollen-0.2.7.dmg" sparkle:edSignature="Wp1ZsVTL2aS611055QDRj4DqqOD3IvvE8jjZOQjjIKBgIe2NT1q15SIkCSo/SCwnxjwvtAtX9ufgDGq2WwMtBQ==" length="7813380" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
