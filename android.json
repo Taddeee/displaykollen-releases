@@ -1,8 +1,8 @@
 {
-  "version": "1.6.5",
-  "versionCode": 9,
-  "url": "https://raw.githubusercontent.com/Taddeee/displaykollen-releases/main/android/DisplaykollenSamsung-1.6.5.apk",
-  "sha256": "9c84793494ff177bb694a5d1c1cf69d2a39ed958988a441ca0feb75783518f28",
-  "notes_sv": "Macen hittar nu plattor och telefoner över Wi-Fi igen, och du kan ansluta via IP-adress som reserv. Ny vilotimer per enhet (Aldrig, 1–8 timmar) låter plattan somna medan Macen är aktiv.",
-  "notes_en": "The Mac finds tablets and phones over Wi-Fi again, with manual IP connection as a fallback. A new per-device sleep timer (never, 1–8 hours) lets the tablet sleep while the Mac stays active."
+  "version": "1.6.6",
+  "versionCode": 10,
+  "url": "https://raw.githubusercontent.com/Taddeee/displaykollen-releases/main/android/DisplaykollenSamsung-1.6.6.apk",
+  "sha256": "a5c90fb8ff867b7d4597b60e24350a54b286422cb1806fd179f85cabcdfb4b1a",
+  "notes_sv": "Mac 0.3.1: Esc stänger skärmdumpsredigeraren (frågar vid osparade ändringar) och snabbförhandsvisningen; DDC-volym för Philips och fler skärmar; oskärpa och pixlering syns direkt i redigeraren. Android 1.6.6: inga fler krascher i bakgrundstjänsten (Android 15+), bara en Wi-Fi-annons per platta.",
+  "notes_en": "Mac 0.3.1: Esc closes the screenshot editor (asks about unsaved changes) and the quick preview; DDC volume for Philips and more displays; blur and pixelate show live in the editor. Android 1.6.6: no more background service crashes (Android 15+), only one Wi-Fi advertisement per tablet."
 }
